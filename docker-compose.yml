@@ -1,0 +1,32 @@
+version: "3.9"
+
+services:
+  va:
+    build: ./VA
+    ports:
+      - "5789:5789"
+    environment:
+      - VB_SERIAL_LOG_PATH=/vb_log/serial.log
+    volumes:
+      - va_events_log:/app/log/events
+      - va_serial_log:/app/log/serial
+      - vb_serial_log:/vb_log
+    restart: unless-stopped
+
+  vb:
+    build: ./VB
+    ports:
+      - "8000:8000"
+    environment:
+      - VITE_WS_URL=ws://va:5789/ws
+      - VITE_API_URL=http://va:5789
+    volumes:
+      - vb_serial_log:/app/src/log
+    depends_on:
+      - va
+    restart: unless-stopped
+
+volumes:
+  va_events_log:
+  va_serial_log:
+  vb_serial_log:

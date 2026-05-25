@@ -1,0 +1,19 @@
+{
+  "events": [
+    "accelerate",
+    "brake",
+    "turn",
+    "change_lane",
+    "emergency",
+    "object_detection"
+  ],
+  "states": [
+    "accelerate",
+    "brake",
+    "back_up",
+    "stop",
+    "constant_speed"
+  ],
+  "directions": ["left", "right"],
+  "severity": ["low", "medium", "high", "critical"]
+}

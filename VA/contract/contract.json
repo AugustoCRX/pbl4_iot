@@ -1,0 +1,22 @@
+{
+  "event": "string",
+  "vehicle_id": "string",
+  "timestamp": "string",
+  "data": {
+    "speed": "int",
+    "acceleration": "int",
+    "motion_state": "string",
+    "emergency": {
+      "state": "bool",
+      "stop": "bool",
+      "severity": "string"
+    },
+    "change_lane": {
+      "state": "bool",
+      "direction": "string"
+    },
+    "object_detection": {
+      "state": "bool"
+    }
+  }
+}

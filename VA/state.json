@@ -1,0 +1,21 @@
+{
+  "vehicle_id": "VA",
+  "speed": -30,
+  "acceleration": 0,
+  "motion_state": "back_up",
+  "emergency": {
+    "state": false,
+    "stop": false,
+    "severity": "low"
+  },
+  "change_lane": {
+    "state": false,
+    "direction": null
+  },
+  "object_detection": {
+    "state": false
+  },
+  "turn": {
+    "direction": "left"
+  }
+}

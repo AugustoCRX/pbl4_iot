@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+uvicorn[standard]
+python-dotenv
+pyserial
+httpx
+pytest
+pytest-asyncio
